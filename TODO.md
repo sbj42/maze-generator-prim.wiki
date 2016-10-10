@@ -1,2 +1,1 @@
-* benchmark
 * horizontal/vertical bias
